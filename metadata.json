@@ -1,0 +1,8 @@
+{
+  "name": "LIFE 60",
+  "description": "कक्षा 12 RBSE अध्ययन, फिटनेस, ध्यान, आदत ट्रैकिंग और दैनिक समीक्षा के लिए 60-दिवसीय व्यक्तिगत जीवन-सुधार ऐप।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
